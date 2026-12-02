@@ -1,0 +1,18 @@
+# Python bytecode and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environments
+.venv/
+venv/
+
+# Personal Advent of Code inputs
+**/input.txt
+
+# Local settings
+.env
+.vscode/
+.idea/
